@@ -1,6 +1,6 @@
 # Sorteerijad
 
 **Oleme Marleen, Liselle ja Sanna.**
-Tahame tõsta inimeste teadliakkust prügi sorteerimisest ja kuidas seda teha.
+Tahame tõsta inimeste teadlikkust prügi sorteerimisest ja kuidas seda teha.
 
-# **Ol(m)e vähem!**
+**OL(M)E VÄHEM!**
