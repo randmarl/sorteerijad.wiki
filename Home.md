@@ -1,7 +1,7 @@
 # Sorteerijad
 
 **Oleme Marleen, Liselle ja Sanna.**
-#Tahame tõsta inimeste teadlikkust prügi sorteerimisest ja kuidas seda teha.
+
 Meie lehe eesmärk on anda hea ülevaade prügi sorteerimise mõjust, vajalikkusest ning plussidest. Soovime levitada keskkonnasõbraliku elu- ning mõtteviisi:). 
 
 Räägime uuendustest, hetkeolukorrast maailmas, erinevatest pakenditüüpidest ja võimalustest panustada ka kogukondlike ürituste kaudu.
